@@ -1,0 +1,162 @@
+.landing-container {
+ height: 100vh;
+ width: 100%;
+ background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+ display: flex;
+ justify-content: center;
+ align-items: center;
+ text-align: center;
+ position: relative;
+ overflow: hidden;
+ font-family: "Poppins", sans-serif;
+}
+/* Hero Content */
+.content {
+ z-index: 2;
+ color: #fff;
+ max-width: 700px;
+}
+.title {
+ font-size: 3.5rem;
+ font-weight: 800;
+ animation: fadeInDown 1s ease-in-out;
+}
+.title span {
+ color: #ffeb3b;
+}
+.subtitle {
+ margin-top: 15px;
+ font-size: 1.3rem;
+ animation: fadeInUp 1.2s ease-in-out;
+}
+/* Call to Action Button */
+.cta-btn {
+ margin-top: 30px;
+ padding: 15px 35px;
+ font-size: 1.2rem;
+ font-weight: bold;
+ border: none;
+ border-radius: 30px;
+ background: #ff5722;
+ color: white;
+ cursor: pointer;
+ transition: 0.3s ease;
+ animation: popIn 1.5s ease-in-out;
+}
+.cta-btn:hover {
+ transform: scale(1.1);
+ background: #e64a19;
+}
+/* Floating Food Icons */
+.floating-food span {
+ position: absolute;
+ font-size: 2.5rem;
+ animation: float 6s ease-in-out infinite;
+}
+.floating-food span:nth-child(1) {
+ top: 20%;
+ left: 10%;
+ animation-delay: 0s;
+}
+.floating-food span:nth-child(2) {
+ top: 10%;
+ right: 15%;
+ animation-delay: 2s;
+}
+.floating-food span:nth-child(3) {
+ bottom: 20%;
+ left: 20%;
+ animation-delay: 4s;
+}
+.floating-food span:nth-child(4) {
+ bottom: 15%;
+ right: 25%;
+ animation-delay: 1s;
+}
+.floating-food span:nth-child(5) {
+ top: 50%;
+ right: 5%;
+ animation-delay: 3s;
+}
+/* Background Animated Circles */
+.bg-circle {
+ position: absolute;
+ border-radius: 50%;
+ opacity: 0.3;
+ animation: pulse 8s infinite;
+}
+.circle1 {
+ width: 300px;
+ height: 300px;
+ background: #ff5722;
+ top: -100px;
+ left: -100px;
+}
+.circle2 {
+ width: 200px;
+ height: 200px;
+ background: #ffeb3b;
+ bottom: -80px;
+ right: -80px;
+}
+.circle3 {
+ width: 150px;
+ height: 150px;
+ background: #8bc34a;
+ top: 60%;
+ left: 70%;
+}
+/* Animations */
+@keyframes float {
+ 0%, 100% {
+   transform: translateY(0px);
+ }
+ 50% {
+   transform: translateY(-25px);
+ }
+}
+@keyframes pulse {
+ 0% {
+   transform: scale(0.9);
+   opacity: 0.4;
+ }
+ 50% {
+   transform: scale(1.1);
+   opacity: 0.6;
+ }
+ 100% {
+   transform: scale(0.9);
+   opacity: 0.4;
+ }
+}
+@keyframes fadeInDown {
+ from {
+   transform: translateY(-40px);
+   opacity: 0;
+ }
+ to {
+   transform: translateY(0px);
+   opacity: 1;
+ }
+}
+@keyframes fadeInUp {
+ from {
+   transform: translateY(40px);
+   opacity: 0;
+ }
+ to {
+   transform: translateY(0px);
+   opacity: 1;
+ }
+}
+@keyframes popIn {
+ 0% {
+   transform: scale(0);
+ }
+ 80% {
+   transform: scale(1.1);
+ }
+ 100% {
+   transform: scale(1);
+ }
+}

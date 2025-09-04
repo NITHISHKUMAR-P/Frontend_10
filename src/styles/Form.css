@@ -1,0 +1,130 @@
+/* Container */
+.form-container {
+  max-width: 600px;
+  margin: 36px auto;
+  padding: 28px;
+  border-radius: 16px;
+  background: linear-gradient(135deg, #6a11cb, #2575fc);
+  color: #fff;
+  box-shadow: 0 14px 35px rgba(0,0,0,.25);
+}
+.form-title { text-align:center; font-size:28px; margin:6px 0 18px; font-weight:800; }
+ 
+/* Box */
+.form-box { display:flex; flex-direction:column; gap:14px; }
+.form-box input, .form-box select, .form-box textarea {
+  width:570px; padding:12px 14px; border:none; border-radius:10px; background:#fff; color:#1f2a44;
+  box-shadow: inset 0 2px 0 rgba(0,0,0,.06);
+}
+.form-box input:focus, .form-box select:focus, .form-box textarea:focus {
+  outline:none; box-shadow:0 0 0 3px rgba(255,193,7,.35), inset 0 2px 0 rgba(0,0,0,.06);
+}
+ 
+/* OTP row */
+.otp-row { display:flex; gap:10px; }
+.otp-row input { flex:1; }
+.btn-small {
+  min-width:110px; padding:10px 14px; border:none; border-radius:10px; font-weight:800; cursor:pointer;
+  background:#00c853; color:#fff;
+}
+.btn-small.secondary { background:#ff9800; color:#2b2b2b; }
+ 
+/* Links */
+.form-links { text-align:center; margin-top:10px; }
+.form-links a { color:#ffeb3b; font-weight:800; text-decoration:none; }
+.form-links a:hover{ text-decoration:underline; }
+ 
+/* Role circles */
+.role-circles{ display:flex; justify-content:center; gap:22px; margin:8px 0 2px; }
+.role-circle{
+  width:110px; height:110px; border-radius:50%; display:flex; align-items:center; justify-content:center;
+  color:#fff; font-weight:900; cursor:pointer; user-select:none; transition:transform .2s, filter .2s;
+  box-shadow:0 8px 22px rgba(0,0,0,.15);
+}
+.role-circle.user{ background:#00b4d8; }
+.role-circle.staff{ background:#ff9800; color:#2b2b2b; }
+.role-circle.admin{ background:#ef476f; }
+.role-circle:hover{ transform:scale(1.05); filter:brightness(1.05); }
+.role-selected{ outline:4px solid #ffeb3b; }
+/* ============================
+   Role Selection (Login Page)
+   ============================ */
+.role-selection {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;   /* spacing between circles */
+  margin: 20px 0;
+}
+ 
+.role-selection label {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+ 
+.role-selection input[type="radio"] {
+  display: none; /* hide default radio button */
+}
+ 
+.role-selection .circle {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #6a11cb, #2575fc);
+  color: white;
+  font-weight: bold;
+  font-size: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  transition: 0.3s ease;
+  cursor: pointer;
+}
+ 
+.role-selection .circle:hover {
+  transform: scale(1.1);
+  background: linear-gradient(135deg, #ff6a00, #ee0979);
+}
+ 
+.role-selection input[type="radio"]:checked + .circle {
+  background: linear-gradient(135deg, #43e97b, #38f9d7);
+  box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.3);
+}
+ 
+ 
+/* Step header */
+.step-sub{ text-align:center; margin-top:-6px; color:#e8f0ff; letter-spacing:.5px; }
+ 
+/* Buttons main */
+.btn-submit{
+  padding:12px 16px; border:none; border-radius:12px;
+  background:linear-gradient(135deg,#ffc107,#ff9800); color:#2b2b2b;
+  font-weight:900; cursor:pointer; box-shadow:0 10px 20px rgba(255,152,0,.35);
+}
+.btn-cancel{
+  padding:12px 16px; border:none; border-radius:12px; background:#e9eefc; color:#1f2a44; font-weight:800; cursor:pointer;
+}
+.form-actions{ display:flex; gap:10px; justify-content:space-between; }
+ 
+/* Split rows for time slot selections */
+.row { display:flex; gap:10px; }
+.row > * { flex:1; }
+ 
+/* Brand text logo (used in step-1) */
+.brand {
+  font-weight: 900; font-size: clamp(36px, 6vw, 64px); letter-spacing: 1px; text-align:center;
+  background: linear-gradient(135deg, #ff7a18 0%, #ffb800 35%, #6dd5fa 70%, #2980b9 100%);
+  -webkit-background-clip: text; background-clip: text; color: transparent;
+  text-shadow: 0 6px 18px rgba(255, 138, 0, 0.15);
+}
+.brand span{ color:#ffd400; -webkit-text-stroke: 1px rgba(0,0,0,.12); }
+.brand-subtitle{ text-align:center; margin-top:4px; font-size:12px; text-transform:uppercase; letter-spacing:3px; color:#e8f0ff; }
+ 
+/* Responsive */
+@media (max-width: 560px){
+  .otp-row, .row { flex-direction:column; }
+  
+}
+ 
